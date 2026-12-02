@@ -33,6 +33,11 @@ html  {
 }
 body { 
 	position: relative;
+  margin: 0;
+  padding: 0;
+  height: 100vh; /* Ocupa el 100% del alto de la ventana */
+  overflow: hidden; /* Oculta las barras de desplazamiento */
+
 }
 
 
